@@ -105,10 +105,10 @@ def build_page(mode: str) -> str:
         out.append(text(bx + bar_w / 2, plot_y + plot_h + 22, f"系列 {i + 1}", 13, label, "400", "middle"))
         out.append(text(bx + bar_w / 2, plot_y + plot_h - bh - 8, str(v), 12, t2, "600", "middle"))
 
-    # tooltip mock
-    out.append(rect(900, 420, 168, 84, tip_bg, 10))
-    out.append(text(920, 452, "2026-11 会员增长", 14, tip_fg, "600"))
-    out.append(text(920, 478, "+68 家 · 环比 12.4%", 13, tip_fg))
+    # tooltip mock - floats in the card header band so it never hides a data label
+    out.append(rect(948, 300, 208, 88, tip_bg, 10))
+    out.append(text(968, 332, "2026-11 会员增长 68 家", 13, tip_fg, "600"))
+    out.append(text(968, 358, "环比 12.4% · 提示框示例", 12, tip_fg))
 
     # stacked line chart card
     out.append(rect(64, 736, 560, 320, card_bg, 14, border))

@@ -1,0 +1,19 @@
+PASS ac4.dark.body_combinations: 16 body combinations, min ratio 4.96 (threshold 4.5)
+PASS ac4.dark.text.chart.label_on_bg.container: ratio 9.33
+PASS ac4.dark.text.chart.label_on_bg.page: ratio 10.25
+PASS ac4.dark.text.chart.tooltip.text_on_chart.tooltip.bg: ratio 13.16
+PASS ac4.dark.text.text.1_on_bg.elevated: ratio 14.58
+PASS ac4.dark.graphic.chart.axis_on_bg.page: ratio 3.30 (graphic objects, threshold 3.0)
+PASS ac4.dark.graphic.chart.axis_on_bg.container: ratio 3.00 (graphic objects, threshold 3.0)
+PASS ac4.dark.graphic.border.3_on_bg.container: ratio 3.79 (graphic objects, threshold 3.0)
+PASS ac4.dark.graphic.border.3_on_bg.page: ratio 4.17 (graphic objects, threshold 3.0)
+PASS ac4.light.body_combinations: 16 body combinations, min ratio 4.64 (threshold 4.5)
+PASS ac4.light.text.chart.label_on_bg.container: ratio 7.56
+PASS ac4.light.text.chart.label_on_bg.page: ratio 7.05
+PASS ac4.light.text.chart.tooltip.text_on_chart.tooltip.bg: ratio 14.59
+PASS ac4.light.text.text.1_on_bg.elevated: ratio 18.13
+PASS ac4.light.graphic.chart.axis_on_bg.page: ratio 3.05 (graphic objects, threshold 3.0)
+PASS ac4.light.graphic.chart.axis_on_bg.container: ratio 3.27 (graphic objects, threshold 3.0)
+PASS ac4.light.graphic.border.3_on_bg.container: ratio 3.24 (graphic objects, threshold 3.0)
+PASS ac4.light.graphic.border.3_on_bg.page: ratio 3.02 (graphic objects, threshold 3.0)
+table written to docs/checks/ac4-contrast.md

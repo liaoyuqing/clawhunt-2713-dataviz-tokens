@@ -1,0 +1,19 @@
+PASS ac5.one_collection: collections=1
+PASS ac5.two_modes: modes=['light', 'dark']
+PASS ac5.variable_count: variables=104 tokens=104
+PASS ac5.unique_names: unique=104 total=104
+PASS ac5.names_match_tokens: missing=none extra=none
+PASS ac5.values_for_both_modes: variables missing a mode: none
+PASS ac5.values_in_unit_range: out-of-range channels: none
+PASS ac5.values_match_tokens: 208 mode values compared, mismatches=none
+PASS ac5.page06_light_exists: design\figma\page-06-chart-light.svg
+PASS ac5.page06_light_text_layers: 104 editable <text> layers
+PASS ac5.page06_light_palette: 8 categorical colours present, missing=none
+PASS ac5.page06_light_title: page title 06 图表与深色模式 present
+PASS ac5.page06_dark_exists: design\figma\page-06-chart-dark.svg
+PASS ac5.page06_dark_text_layers: 104 editable <text> layers
+PASS ac5.page06_dark_palette: 8 categorical colours present, missing=none
+PASS ac5.page06_dark_title: page title 06 图表与深色模式 present
+PASS ac5.strict_light_export: 104/104 tokens are single-mode strings
+PASS ac5.strict_dark_export: 104/104 tokens are single-mode strings
+summary written to docs/checks/ac5-modes.md

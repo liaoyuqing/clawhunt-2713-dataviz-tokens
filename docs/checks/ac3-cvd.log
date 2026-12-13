@@ -1,0 +1,11 @@
+PASS ac3.deuteranopia.file_exists: cvd-deuteranopia.png exists=True
+PASS ac3.deuteranopia.size: size=(1680, 1160) manifest=(1680, 1160)
+PASS ac3.deuteranopia.all_eight_visible: 8/8 simulated colours found with at least 250 sampled pixels
+PASS ac3.deuteranopia.adjacent_after_simulation: min adjacent CIEDE2000 after simulation = 11.72 (threshold 10)
+PASS ac3.deuteranopia.all_pairs_after_simulation: min CIEDE2000 over all 28 simulated pairs = 11.72
+PASS ac3.protanopia.file_exists: cvd-protanopia.png exists=True
+PASS ac3.protanopia.size: size=(1680, 1160) manifest=(1680, 1160)
+PASS ac3.protanopia.all_eight_visible: 8/8 simulated colours found with at least 250 sampled pixels
+PASS ac3.protanopia.adjacent_after_simulation: min adjacent CIEDE2000 after simulation = 14.62 (threshold 10)
+PASS ac3.protanopia.all_pairs_after_simulation: min CIEDE2000 over all 28 simulated pairs = 11.06
+detail table written to docs/checks/ac3-cvd.md

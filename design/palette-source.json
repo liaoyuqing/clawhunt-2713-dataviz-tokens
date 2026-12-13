@@ -1,0 +1,245 @@
+{
+  "$comment": "Single editable source for every colour in this delivery. tools/build_tokens.py turns it into tokens/tokens.json, the per-mode DTCG files, CSS/TS exports and the Figma variable collection. Ramps are interpolated in CIE Lab between three anchors (weak tint -> base -> strong shade). The categorical palette is built on two lightness tiers crossed with four blue-yellow positions, then verified pairwise under deuteranopia and protanopia.",
+  "name": "Member-space platform - brand data-visualisation and dark mode colour system",
+  "version": "1.0.0",
+  "families": [
+    {
+      "key": "brand",
+      "label": "Brand indigo",
+      "steps": 10,
+      "base_step": 6,
+      "light": [
+        "#EEF3FF",
+        "#2F5BD4",
+        "#152C63"
+      ],
+      "dark": [
+        "#101A2E",
+        "#6D8BF0",
+        "#C6D4FF"
+      ]
+    },
+    {
+      "key": "success",
+      "label": "Success green",
+      "steps": 10,
+      "base_step": 6,
+      "light": [
+        "#E9F7F0",
+        "#0E8A66",
+        "#0A4A38"
+      ],
+      "dark": [
+        "#0F2620",
+        "#45B08C",
+        "#A6E3CC"
+      ]
+    },
+    {
+      "key": "warning",
+      "label": "Warning amber",
+      "steps": 10,
+      "base_step": 6,
+      "light": [
+        "#FDF3E3",
+        "#C97A0E",
+        "#5C3603"
+      ],
+      "dark": [
+        "#2A1E0B",
+        "#E9A63C",
+        "#F7D9A4"
+      ]
+    },
+    {
+      "key": "error",
+      "label": "Error red",
+      "steps": 10,
+      "base_step": 6,
+      "light": [
+        "#FDECEC",
+        "#C93A3A",
+        "#5E1414"
+      ],
+      "dark": [
+        "#2B1214",
+        "#EE7474",
+        "#FAC4C4"
+      ]
+    },
+    {
+      "key": "info",
+      "label": "Info blue",
+      "steps": 10,
+      "base_step": 6,
+      "light": [
+        "#E8F3FB",
+        "#1778B8",
+        "#0A3352"
+      ],
+      "dark": [
+        "#0D2030",
+        "#4FA9DC",
+        "#B3DDF5"
+      ]
+    },
+    {
+      "key": "gray",
+      "label": "Neutral gray",
+      "steps": 14,
+      "base_step": 8,
+      "light": [
+        "#F8F9FB",
+        "#6B7480",
+        "#0D1117"
+      ],
+      "dark": [
+        "#10151D",
+        "#8B94A2",
+        "#F6F8FB"
+      ]
+    }
+  ],
+  "categorical": {
+    "light": [
+      "#285EA6",
+      "#007578",
+      "#6C6C56",
+      "#A64017",
+      "#619DED",
+      "#4EB5B3",
+      "#D17873",
+      "#B39A35"
+    ],
+    "dark": [
+      "#6185D3",
+      "#009C9F",
+      "#998F86",
+      "#CA5A32",
+      "#91C8FF",
+      "#82DBD6",
+      "#FD9D8C",
+      "#FADB6F"
+    ]
+  },
+  "sequential": {
+    "light": [
+      "#EEF3FF",
+      "#D8E3FC",
+      "#B6C9F6",
+      "#8CA8EA",
+      "#6183D8",
+      "#3A5CBE",
+      "#152C63"
+    ],
+    "dark": [
+      "#101A2E",
+      "#1B2B4A",
+      "#2C4270",
+      "#43619A",
+      "#6483C2",
+      "#93AEE4",
+      "#C6D4FF"
+    ]
+  },
+  "diverging": {
+    "light": [
+      "#8E1F2E",
+      "#B84150",
+      "#D67E88",
+      "#EEBFC4",
+      "#EDEFF3",
+      "#BFD0F5",
+      "#8CA9EE",
+      "#5A7EE0",
+      "#2A4CA8"
+    ],
+    "dark": [
+      "#F08A8A",
+      "#D96C6C",
+      "#B14E55",
+      "#763B45",
+      "#2B2F36",
+      "#33507F",
+      "#4E74B8",
+      "#7FA1E8",
+      "#B3CBFF"
+    ]
+  },
+  "ui": {
+    "bg": {
+      "page": [
+        "#F6F7F9",
+        "#0C0F15"
+      ],
+      "container": [
+        "#FFFFFF",
+        "#151A22"
+      ],
+      "elevated": [
+        "#FFFFFF",
+        "#1D232D"
+      ],
+      "subtle": [
+        "#EDF0F4",
+        "#232A35"
+      ]
+    },
+    "text": {
+      "1": [
+        "#12161D",
+        "#F4F6F9"
+      ],
+      "2": [
+        "#333B47",
+        "#D2D8E1"
+      ],
+      "3": [
+        "#556070",
+        "#A6AEBB"
+      ],
+      "4": [
+        "#636C7A",
+        "#8F98A6"
+      ]
+    },
+    "border": {
+      "1": [
+        "#E3E7ED",
+        "#252C37"
+      ],
+      "2": [
+        "#CDD3DC",
+        "#333B48"
+      ],
+      "3": [
+        "#86909C",
+        "#6B7686"
+      ]
+    },
+    "chart": {
+      "axis": [
+        "#868F9C",
+        "#5C6675"
+      ],
+      "grid": [
+        "#E7EAEF",
+        "#232A34"
+      ],
+      "label": [
+        "#4B5563",
+        "#B6BECB"
+      ],
+      "tooltip": {
+        "bg": [
+          "#1B2230",
+          "#232B38"
+        ],
+        "text": [
+          "#F3F5F8",
+          "#F4F6F9"
+        ]
+      }
+    }
+  }
+}

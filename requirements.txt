@@ -1,0 +1,4 @@
+# runtime for the builders and the PNG checks
+Pillow>=10.0
+# test runner
+pytest>=7.4

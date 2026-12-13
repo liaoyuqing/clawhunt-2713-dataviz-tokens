@@ -1,0 +1,185 @@
+{
+  "generator": "tools/build_figures.py",
+  "images": [
+    {
+      "file": "docs/screenshots/cvd-none.png",
+      "cvd": "none",
+      "severity": 0,
+      "source": "color.chart.categorical.1-8 (light mode)",
+      "size": [
+        1680,
+        1160
+      ],
+      "series": [
+        {
+          "index": 1,
+          "original": "#285EA6",
+          "simulated": "#285EA6",
+          "pixels": 17894
+        },
+        {
+          "index": 2,
+          "original": "#007578",
+          "simulated": "#007578",
+          "pixels": 21494
+        },
+        {
+          "index": 3,
+          "original": "#6C6C56",
+          "simulated": "#6C6C56",
+          "pixels": 13544
+        },
+        {
+          "index": 4,
+          "original": "#A64017",
+          "simulated": "#A64017",
+          "pixels": 19469
+        },
+        {
+          "index": 5,
+          "original": "#619DED",
+          "simulated": "#619DED",
+          "pixels": 23294
+        },
+        {
+          "index": 6,
+          "original": "#4EB5B3",
+          "simulated": "#4EB5B3",
+          "pixels": 12269
+        },
+        {
+          "index": 7,
+          "original": "#D17873",
+          "simulated": "#D17873",
+          "pixels": 16394
+        },
+        {
+          "index": 8,
+          "original": "#B39A35",
+          "simulated": "#B39A35",
+          "pixels": 20444
+        }
+      ]
+    },
+    {
+      "file": "docs/screenshots/cvd-deuteranopia.png",
+      "cvd": "deuteranopia",
+      "severity": 1.0,
+      "source": "color.chart.categorical.1-8 (light mode)",
+      "size": [
+        1680,
+        1160
+      ],
+      "series": [
+        {
+          "index": 1,
+          "original": "#285EA6",
+          "simulated": "#2359A5",
+          "pixels": 17894
+        },
+        {
+          "index": 2,
+          "original": "#007578",
+          "simulated": "#5D6479",
+          "pixels": 21494
+        },
+        {
+          "index": 3,
+          "original": "#6C6C56",
+          "simulated": "#706B57",
+          "pixels": 13544
+        },
+        {
+          "index": 4,
+          "original": "#A64017",
+          "simulated": "#766912",
+          "pixels": 19469
+        },
+        {
+          "index": 5,
+          "original": "#619DED",
+          "simulated": "#6995EB",
+          "pixels": 23294
+        },
+        {
+          "index": 6,
+          "original": "#4EB5B3",
+          "simulated": "#9AA0B4",
+          "pixels": 12269
+        },
+        {
+          "index": 7,
+          "original": "#D17873",
+          "simulated": "#A19871",
+          "pixels": 16394
+        },
+        {
+          "index": 8,
+          "original": "#B39A35",
+          "simulated": "#B09F3B",
+          "pixels": 20444
+        }
+      ]
+    },
+    {
+      "file": "docs/screenshots/cvd-protanopia.png",
+      "cvd": "protanopia",
+      "severity": 1.0,
+      "source": "color.chart.categorical.1-8 (light mode)",
+      "size": [
+        1680,
+        1160
+      ],
+      "series": [
+        {
+          "index": 1,
+          "original": "#285EA6",
+          "simulated": "#3A64A9",
+          "pixels": 17894
+        },
+        {
+          "index": 2,
+          "original": "#007578",
+          "simulated": "#6C6F78",
+          "pixels": 21494
+        },
+        {
+          "index": 3,
+          "original": "#6C6C56",
+          "simulated": "#706A55",
+          "pixels": 13544
+        },
+        {
+          "index": 4,
+          "original": "#A64017",
+          "simulated": "#5D5210",
+          "pixels": 19469
+        },
+        {
+          "index": 5,
+          "original": "#619DED",
+          "simulated": "#7BA2F0",
+          "pixels": 23294
+        },
+        {
+          "index": 6,
+          "original": "#4EB5B3",
+          "simulated": "#ABADB3",
+          "pixels": 12269
+        },
+        {
+          "index": 7,
+          "original": "#D17873",
+          "simulated": "#8B8672",
+          "pixels": 16394
+        },
+        {
+          "index": 8,
+          "original": "#B39A35",
+          "simulated": "#AA9727",
+          "pixels": 20444
+        }
+      ]
+    }
+  ]
+}

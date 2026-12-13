@@ -1,0 +1,9 @@
+PASS ac2.light.adjacent_min: min CIEDE2000 over pairs 1-2..7-8 = 21.86 (threshold 10)
+PASS ac2.light.all_adjacent_pass: 7/7 adjacent pairs at or above 10
+PASS ac2.light.wrap: 8-1 wrap CIEDE2000 = 56.99
+PASS ac2.light.all_pairs_min: min CIEDE2000 over all 28 pairs = 21.86
+PASS ac2.dark.adjacent_min: min CIEDE2000 over pairs 1-2..7-8 = 21.37 (threshold 10)
+PASS ac2.dark.all_adjacent_pass: 7/7 adjacent pairs at or above 10
+PASS ac2.dark.wrap: 8-1 wrap CIEDE2000 = 58.02
+PASS ac2.dark.all_pairs_min: min CIEDE2000 over all 28 pairs = 18.64
+full table written to docs/checks/ac2-dei.md

@@ -1,0 +1,55 @@
+{
+  "schema": "clawforge-2713-figma-evidence-manifest/v2",
+  "order": 2713,
+  "rework": 1,
+  "capturedAt": "2026-12-19T15:10:16.764Z",
+  "figma": {
+    "desktopVersion": "126.12.8",
+    "locale": "zh-CN",
+    "documentName": "clean-candidate-2713"
+  },
+  "provenance": {
+    "authoring": "OpenPencil CLI 0.18.0 offline authoring from variables.figma.json and the two page-06 SVG models on an empty seed",
+    "finalization": "Figma Desktop 126.12.8 (Windows zh-CN) imported the authored .fig into a cloud document and exported the delivered source with File > Save local copy",
+    "runtimeReadback": "tools/figma_runtime_verifier/code.js (read-only Figma Plugin API reader) executed in the imported Figma document; the JSON report was copied verbatim",
+    "savedFigProbe": "OpenPencil CLI 0.18.0 eval --json read-only parse of the Figma-saved delivered .fig"
+  },
+  "artifacts": [
+    {
+      "role": "fig_source",
+      "path": "design/figma/2713-dataviz-tokens.fig",
+      "bytes": 111446,
+      "sha256": "428e9fb2d805d2a4441bfd5757ca4b9be923a7658fd6e9a4cdedb99f9708e03b"
+    },
+    {
+      "role": "figma_runtime_verify",
+      "path": "design/figma/run/figma-runtime-verify.json",
+      "bytes": 6110,
+      "sha256": "3e48cb1d10796d4af86e0d1866f36b8618e97e872e6cd8298779b11857ebec4a"
+    },
+    {
+      "role": "openpencil_saved_probe",
+      "path": "design/figma/run/saved-fig-probe.json",
+      "bytes": 59934,
+      "sha256": "df7bd695f7da3f26711e952f3e51e96aab7646751e829730fd9e4dcfa229d980"
+    },
+    {
+      "role": "variable_panel_modes",
+      "path": "docs/screenshots/figma-variables-modes.png",
+      "bytes": 290650,
+      "sha256": "3580f3dec4ab12398e24bda528b67d62cb94ae81074dc172dedd7a3dd1abcdea"
+    },
+    {
+      "role": "page06_overview_both_modes",
+      "path": "docs/screenshots/figma-page06-overview-both-modes.png",
+      "bytes": 414206,
+      "sha256": "6053a2e4f3ccb21f394d827d82d67989b6c01246226565ce242d793f26fcaf23"
+    }
+  ],
+  "notes": [
+    "fig_source is the Figma-saved final .fig; meta.json records file_name=clean-candidate-2713 and exported_at=2026-12-19T14:52:35.945Z.",
+    "figma_runtime_verify.json is the verbatim read-only Figma Plugin API readback (generatedAt=2026-12-19T14:59:40.423Z).",
+    "openpencil_saved_probe.json is a read-only parse of the delivered .fig after Figma saved it; it confirms the variables, both mode values, frames, bindings and text layers persisted in the source file.",
+    "PNG screenshots are unedited 2560x1440 captures of the Figma window."
+  ]
+}

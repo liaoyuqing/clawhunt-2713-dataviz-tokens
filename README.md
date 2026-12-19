@@ -7,11 +7,12 @@ produced by a script in this repository, so the palette can be re-measured rathe
 
 ```
 tokens/            generated token set (JSON, strict per-mode JSON, CSS, TypeScript)
-design/            editable palette source + colour swatch sheet + Figma-importable files
-tools/             builders and acceptance checkers (Python 3.11, standard library only + Pillow)
+design/            editable palette source, colour swatch sheet, final Figma .fig + page-06 SVGs
+design/figma/run/  read-only runtime readback, saved-.fig probe, evidence manifest (schema v2)
+tools/             builders, acceptance checkers, read-only runtime verifier and probe
 tests/             pytest suite that re-asserts the acceptance criteria
-docs/checks/       measured tables written by the checkers
-docs/screenshots/  deuteranopia / protanopia simulation images + manifest
+docs/checks/       measured tables written by the checkers, including Figma evidence (ac5)
+docs/screenshots/  CVD simulations + real Figma Variables and page-06 captures
 ```
 
 ## Reproduce
@@ -21,10 +22,11 @@ python -m pip install -r requirements.txt
 python tools/build_tokens.py     # palette source -> tokens/*, design/figma/variables.figma.json
 python tools/build_figures.py    # -> design/figma/page-06-*.svg, design/palette-*.svg, docs/screenshots/*.png
 python tools/check_all.py        # every acceptance checker, writes docs/checks/summary.log
-python -m pytest -q              # same criteria as tests
+python tools/check_figma_evidence.py  # final .fig + runtime readback + saved-.fig probe + real PNGs
+python -m pytest -q              # same token criteria as tests
 ```
 
-Neither build step needs the network, a database or a Figma account. `python tools/check_all.py`
+The build steps and all checkers need no network, database or Figma account. `python tools/check_all.py`
 exits 0 only when all five acceptance groups pass; it currently reports:
 
 ```
@@ -34,6 +36,12 @@ check_ac3_cvd:    exit=0 checks=10 pass=10 fail=0
 check_ac4_contrast: exit=0 checks=18 pass=18 fail=0
 check_ac5_modes:  exit=0 checks=18 pass=18 fail=0
 ```
+
+`python tools/check_figma_evidence.py` validates the delivered Figma source and its read-only
+runtime evidence (139 checks, 0 failures). It recomputes variable values, binding histograms and
+text layers from the descriptor, `tokens.json` and both page-06 SVGs. If the OpenPencil CLI 0.18.0
+is installed, setting `OPENPENCIL_CLI_JS` to its `@open-pencil/cli/bin/openpencil.js` also re-runs
+the read-only probe live against the delivered `.fig`.
 
 ## Token families
 
@@ -94,30 +102,48 @@ scale stays perceptually even rather than sRGB-linear.
 | 2. adjacent categorical CIEDE2000 >= 10 | `docs/checks/ac2-dei.md` | `tools/check_ac2_dei.py` | light min 21.86 (wrap 8-1: 56.99), dark min 21.37, 7/7 adjacent pairs each |
 | 3. two CVD screenshots, all eight colours visible | `docs/screenshots/cvd-deuteranopia.png`, `cvd-protanopia.png` | `tools/check_ac3_cvd.py` | 8/8 colours >= 250 sampled pixels in both; min adjacent after simulation 11.72 (deutan) and 14.62 (protan) |
 | 4. dark body-text contrast >= 4.5:1 everywhere | `docs/checks/ac4-contrast.md` | `tools/check_ac4_contrast.py` | dark worst 4.96 over 16 combinations, light worst 4.64; axis/border >= 3.0 for graphics |
-| 5. colour variable collection has light and dark modes | `design/figma/variables.figma.json` | `tools/check_ac5_modes.py` | 1 collection, modes `["light","dark"]`, 104 variables x 2 values matching the token file |
+| 5. colour variable collection has light and dark modes | `design/figma/2713-dataviz-tokens.fig`, `design/figma/run/figma-runtime-verify.json`, `docs/screenshots/figma-variables-modes.png` | `tools/check_figma_evidence.py` (+ `tools/check_ac5_modes.py` for the descriptor) | Figma-saved `.fig`: one `Brand color` collection, modes `light`/`dark`, 104 COLOR variables x 2 persisted values; page 06 has two 1280x1720 frames (explicit + resolved mode per frame) with 258 bound paints each, 0 unbound; variables panel shows both mode columns |
 
 Contrast follows WCAG 2.2 relative luminance; colour distance follows CIEDE2000 with the
 Sharma (2005) parametric weights, validated against the published test pairs in `tools/colorlib.py`.
 Simulation uses the Machado, Oliveira and Fernandes (2009) matrices at severity 1.0, applied in
 linear RGB.
 
-## The page-06 mock and Figma
+## Figma source, variables and page 06
 
-AC5 asks for a Figma colour-variable collection with two modes. No Figma seat was available for
-this job, so the repository ships the same information in two re-importable forms instead of a
-cloud file:
+The Figma deliverable is `design/figma/2713-dataviz-tokens.fig` (111446 bytes, sha256
+`428e9fb2d805d2a4441bfd5757ca4b9be923a7658fd6e9a4cdedb99f9708e03b`), a native `.fig` file saved from
+Figma Desktop 126.12.8. It is a ZIP container with `canvas.fig` (Kiwi), `meta.json`, `thumbnail.png` and
+`images/`; its metadata records `file_name` `clean-candidate-2713` and `exported_at`
+`2026-12-19T14:52:35.945Z`. Open it locally in Figma Desktop (or import it as a `.fig` source) and inspect:
 
-* `design/figma/variables.figma.json` - collection name, both mode names, and 104 variables named
-  `color/brand/1`, each with a value per mode. A plugin or the Figma REST API can read this
-  directly; the shape mirrors the variable model rather than any one tool.
-* `design/figma/page-06-chart-light.svg` and `page-06-chart-dark.svg` - the "06 图表与深色模式"
-  page as SVG: KPI row, grouped bars, line chart, sequential and diverging strips, the eight
-  categorical chips with their adjacent distances, the brand ramp and the surface/text row.
-  Each file keeps 104 editable `<text>` layers, so labels stay text rather than outlines.
-* `design/palette-source.json` - the single editable colour source; both the SVG pages and the
-  token files are generated from it, which is what keeps the drawing and the tokens in sync.
+* **Variables** - the only collection is `Brand color`, with modes `light` (default) and `dark`;
+  104 COLOR variables named `color/brand/1`, `color/bg/page`, `color/chart/categorical/1`, ... each with
+  a light and a dark value. Representative values: `color/bg/page` light `#F6F7F9` / dark `#0C0F15`;
+  `color/brand/6` light `#2F5BD4` / dark `#6D8BF0`; `color/text/1` light `#12161D` / dark `#F4F6F9`;
+  `color/chart/categorical/1` light `#285EA6` / dark `#6185D3`.
+* **Page `06 图表与深色模式`** - one page, two 1280x1720 top-level frames: `06 图表与深色模式 · Light`
+  at (0, 0) and `06 图表与深色模式 · Dark` at (1380, 0). Each frame contains 198 child nodes
+  (104 TEXT, 62 RECTANGLE, 18 ELLIPSE, 14 VECTOR) and explicitly pins its mode: the frame's own
+  explicitModeId and resolvedModeId both equal that mode's id. Each frame has 258 solid paint slots bound to variables (48 distinct
+  variables per frame), 0 unbound solid paints. Charts, surfaces, borders, labels and tooltips all
+  reference the `Brand color` variables, so the Light and Dark frames render the matching mode values.
+* **Evidence** - `design/figma/run/figma-runtime-verify.json` is a verbatim read-only Figma Plugin API
+  readback from the imported document (`generatedAt` `2026-12-19T14:59:40.423Z`);
+  `design/figma/run/saved-fig-probe.json` is a read-only parse of the delivered, Figma-saved
+  `.fig` confirming the 104 variables x 2 values, two frames, binding histograms and 104 text layers per
+  frame persisted in the file. `docs/screenshots/figma-variables-modes.png` is the Figma Variables panel
+  with `Brand color`, 104 variables and the light/dark columns; `docs/screenshots/figma-page06-overview-both-modes.png`
+  shows both frames side by side at 40%. Both are unedited 2560x1440 captures.
 
-`design/figma/README.md` describes the import path and the exact variable naming.
+`tools/check_figma_evidence.py` pins the SHA-256 of the `.fig`, report, probe and both PNGs, validates the
+ZIP container and its metadata, verifies the runtime readback against the descriptor/SVGs, checks the
+persisted values in the saved `.fig`, and samples the screenshots for the expected light/dark colours and
+layout brightness. `design/figma/README.md` describes the variable naming and re-verification steps;
+`design/figma/RUNBOOK.md` is the delivery runbook. The legacy descriptor
+`design/figma/variables.figma.json`, both page-06 SVG models and `design/palette-source.json` remain in
+the repository as the single editable colour source used to generate and cross-check everything above.
+
 
 ## Notes
 

@@ -1,0 +1,237 @@
+{
+  "schema": "clawforge-2713-readonly-runtime-verify/v1",
+  "generatedAt": "2026-12-19T14:59:40.423Z",
+  "page": {
+    "id": "434752734:108",
+    "name": "06 图表与深色模式",
+    "topLevel": [
+      {
+        "id": "434752734:109",
+        "name": "06 图表与深色模式 · Light",
+        "type": "FRAME"
+      },
+      {
+        "id": "434752734:308",
+        "name": "06 图表与深色模式 · Dark",
+        "type": "FRAME"
+      }
+    ]
+  },
+  "variableReport": {
+    "collection": {
+      "id": "VariableCollectionId:434752734:1",
+      "name": "Brand color",
+      "modes": [
+        {
+          "modeId": "434752734:2",
+          "name": "light"
+        },
+        {
+          "modeId": "434752734:3",
+          "name": "dark"
+        }
+      ],
+      "defaultModeId": "434752734:2",
+      "variableCount": 104
+    },
+    "otherCollections": [],
+    "colorVariables": 104,
+    "missingModeValue": [],
+    "values": {
+      "color/bg/page": {
+        "light": [
+          246,
+          247,
+          249,
+          1
+        ],
+        "dark": [
+          12,
+          15,
+          21,
+          1
+        ]
+      },
+      "color/brand/6": {
+        "light": [
+          47,
+          91,
+          212,
+          1
+        ],
+        "dark": [
+          109,
+          139,
+          240,
+          1
+        ]
+      },
+      "color/text/1": {
+        "light": [
+          18,
+          22,
+          29,
+          1
+        ],
+        "dark": [
+          244,
+          246,
+          249,
+          1
+        ]
+      },
+      "color/chart/categorical/1": {
+        "light": [
+          40,
+          94,
+          166,
+          1
+        ],
+        "dark": [
+          97,
+          133,
+          211,
+          1
+        ]
+      }
+    }
+  },
+  "frameReports": [
+    {
+      "id": "434752734:109",
+      "name": "06 图表与深色模式 · Light",
+      "width": 1280,
+      "height": 1720,
+      "explicitModeId": "434752734:2",
+      "resolvedModeId": "434752734:2",
+      "explicitModeName": "light",
+      "resolvedModeName": "light",
+      "nodeCount": 199,
+      "text": 104,
+      "rect": 62,
+      "ellipse": 18,
+      "vector": 14,
+      "boundPaints": 258,
+      "unboundSolidPaints": 0,
+      "distinctBoundVariables": 48,
+      "usedVars": {
+        "color/bg/page": 2,
+        "color/text/1": 9,
+        "color/text/3": 42,
+        "color/bg/container": 30,
+        "color/border/1": 41,
+        "color/chart/categorical/1": 10,
+        "color/text/2": 21,
+        "color/chart/sequential/4": 2,
+        "color/chart/diverging/7": 2,
+        "color/brand/6": 2,
+        "color/chart/grid": 9,
+        "color/chart/label": 29,
+        "color/chart/axis": 2,
+        "color/chart/categorical/2": 9,
+        "color/chart/categorical/3": 9,
+        "color/chart/categorical/4": 2,
+        "color/chart/categorical/5": 2,
+        "color/chart/categorical/6": 2,
+        "color/chart/categorical/7": 2,
+        "color/chart/categorical/8": 2,
+        "color/chart/tooltip/bg": 1,
+        "color/chart/tooltip/text": 2,
+        "color/chart/sequential/1": 1,
+        "color/chart/sequential/2": 1,
+        "color/chart/sequential/3": 1,
+        "color/chart/sequential/5": 1,
+        "color/chart/sequential/6": 1,
+        "color/chart/sequential/7": 1,
+        "color/chart/diverging/1": 1,
+        "color/chart/diverging/2": 1,
+        "color/chart/diverging/3": 1,
+        "color/chart/diverging/4": 1,
+        "color/chart/diverging/5": 1,
+        "color/chart/diverging/6": 1,
+        "color/chart/diverging/8": 1,
+        "color/chart/diverging/9": 1,
+        "color/brand/1": 1,
+        "color/brand/2": 1,
+        "color/brand/3": 1,
+        "color/brand/4": 1,
+        "color/brand/5": 1,
+        "color/brand/7": 1,
+        "color/brand/8": 1,
+        "color/brand/9": 1,
+        "color/brand/10": 1,
+        "color/bg/elevated": 1,
+        "color/bg/subtle": 1,
+        "color/text/4": 1
+      }
+    },
+    {
+      "id": "434752734:308",
+      "name": "06 图表与深色模式 · Dark",
+      "width": 1280,
+      "height": 1720,
+      "explicitModeId": "434752734:3",
+      "resolvedModeId": "434752734:3",
+      "explicitModeName": "dark",
+      "resolvedModeName": "dark",
+      "nodeCount": 199,
+      "text": 104,
+      "rect": 62,
+      "ellipse": 18,
+      "vector": 14,
+      "boundPaints": 258,
+      "unboundSolidPaints": 0,
+      "distinctBoundVariables": 48,
+      "usedVars": {
+        "color/bg/page": 2,
+        "color/text/1": 9,
+        "color/text/3": 42,
+        "color/bg/container": 30,
+        "color/border/1": 41,
+        "color/chart/categorical/1": 10,
+        "color/text/2": 21,
+        "color/chart/sequential/4": 2,
+        "color/chart/diverging/7": 2,
+        "color/brand/6": 2,
+        "color/chart/grid": 9,
+        "color/chart/label": 29,
+        "color/chart/axis": 2,
+        "color/chart/categorical/2": 9,
+        "color/chart/categorical/3": 9,
+        "color/chart/categorical/4": 2,
+        "color/chart/categorical/5": 2,
+        "color/chart/categorical/6": 2,
+        "color/chart/categorical/7": 2,
+        "color/chart/categorical/8": 2,
+        "color/chart/tooltip/bg": 1,
+        "color/chart/tooltip/text": 2,
+        "color/chart/sequential/1": 1,
+        "color/chart/sequential/2": 1,
+        "color/chart/sequential/3": 1,
+        "color/chart/sequential/5": 1,
+        "color/chart/sequential/6": 1,
+        "color/chart/sequential/7": 1,
+        "color/chart/diverging/1": 1,
+        "color/chart/diverging/2": 1,
+        "color/chart/diverging/3": 1,
+        "color/chart/diverging/4": 1,
+        "color/chart/diverging/5": 1,
+        "color/chart/diverging/6": 1,
+        "color/chart/diverging/8": 1,
+        "color/chart/diverging/9": 1,
+        "color/brand/1": 1,
+        "color/brand/2": 1,
+        "color/brand/3": 1,
+        "color/brand/4": 1,
+        "color/brand/5": 1,
+        "color/brand/7": 1,
+        "color/brand/8": 1,
+        "color/brand/9": 1,
+        "color/brand/10": 1,
+        "color/bg/elevated": 1,
+        "color/bg/subtle": 1,
+        "color/text/4": 1
+      }
+    }
+  ]
+}

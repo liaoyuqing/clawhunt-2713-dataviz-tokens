@@ -1,0 +1,139 @@
+PASS manifest.exists: design\figma\run\evidence-manifest.json
+PASS manifest.schema: clawforge-2713-figma-evidence-manifest/v2
+PASS manifest.order: order=2713 rework=1
+PASS manifest.capturedAt: 2026-12-19T15:10:16.764Z
+PASS manifest.figma_metadata: {"desktopVersion": "126.12.8", "locale": "zh-CN", "documentName": "clean-candidate-2713"}
+PASS manifest.provenance: authoring / finalization / runtimeReadback / savedFigProbe recorded
+PASS manifest.roles_unique: duplicates=none
+PASS manifest.roles_known: missing=none, unknown=none
+PASS artifact.fig_source.declared: path=design/figma/2713-dataviz-tokens.fig, bytes=111446, sha256=428e9fb2d805d2a4…
+PASS artifact.fig_source.exists: design/figma/2713-dataviz-tokens.fig
+PASS artifact.fig_source.bytes_pinned: 111446 B (expected 111446)
+PASS artifact.fig_source.sha256_pinned: 428e9fb2d805d2a4… (expected 428e9fb2d805d2a4…)
+PASS artifact.figma_runtime_verify.declared: path=design/figma/run/figma-runtime-verify.json, bytes=6110, sha256=3e48cb1d10796d4a…
+PASS artifact.figma_runtime_verify.exists: design/figma/run/figma-runtime-verify.json
+PASS artifact.figma_runtime_verify.bytes_pinned: 6110 B (expected 6110)
+PASS artifact.figma_runtime_verify.sha256_pinned: 3e48cb1d10796d4a… (expected 3e48cb1d10796d4a…)
+PASS artifact.openpencil_saved_probe.declared: path=design/figma/run/saved-fig-probe.json, bytes=59934, sha256=df7bd695f7da3f26…
+PASS artifact.openpencil_saved_probe.exists: design/figma/run/saved-fig-probe.json
+PASS artifact.openpencil_saved_probe.bytes_pinned: 59934 B (expected 59934)
+PASS artifact.openpencil_saved_probe.sha256_pinned: df7bd695f7da3f26… (expected df7bd695f7da3f26…)
+PASS artifact.variable_panel_modes.declared: path=docs/screenshots/figma-variables-modes.png, bytes=290650, sha256=3580f3dec4ab1239…
+PASS artifact.variable_panel_modes.exists: docs/screenshots/figma-variables-modes.png
+PASS artifact.variable_panel_modes.bytes_pinned: 290650 B (expected 290650)
+PASS artifact.variable_panel_modes.sha256_pinned: 3580f3dec4ab1239… (expected 3580f3dec4ab1239…)
+PASS artifact.page06_overview_both_modes.declared: path=docs/screenshots/figma-page06-overview-both-modes.png, bytes=414206, sha256=6053a2e4f3ccb21f…
+PASS artifact.page06_overview_both_modes.exists: docs/screenshots/figma-page06-overview-both-modes.png
+PASS artifact.page06_overview_both_modes.bytes_pinned: 414206 B (expected 414206)
+PASS artifact.page06_overview_both_modes.sha256_pinned: 6053a2e4f3ccb21f… (expected 6053a2e4f3ccb21f…)
+PASS fig.exists: design/figma/2713-dataviz-tokens.fig
+PASS fig.size: 111446 B
+PASS fig.zip_container: Figma .fig ZIP container
+PASS fig.members: members=['canvas.fig', 'thumbnail.png', 'meta.json', 'images/']
+PASS fig.crc: CRC check over all members
+PASS fig.meta.file_name: 'clean-candidate-2713'
+PASS fig.meta.exported_at: '2026-12-19T14:52:35.945Z'
+PASS fig.thumbnail: thumbnail=14201 B
+PASS fig.canvas_kiwi: canvas.fig=96221 B, magic=b'fig-kiwi'
+PASS independent.descriptor_tokens: 104 variables; descriptor values equal tokens.json for both modes
+PASS independent.frame_histograms: light/dark histograms identical: 48 distinct variables, 258 paints each
+PASS independent.text_layers: 104 text layers per mode; light and dark texts differ
+PASS runtime.exists: design\figma\run\figma-runtime-verify.json
+PASS runtime.schema: clawforge-2713-readonly-runtime-verify/v1
+PASS runtime.generatedAt: 2026-12-19T14:59:40.423Z
+PASS runtime.page_name: '06 图表与深色模式'
+PASS runtime.page_two_frames: topLevel=[('06 图表与深色模式 · Light', 'FRAME'), ('06 图表与深色模式 · Dark', 'FRAME')]
+PASS runtime.page_id: 434752734:108
+PASS runtime.collection_name: 'Brand color'
+PASS runtime.modes: modes=[('light', '434752734:2'), ('dark', '434752734:3')]
+PASS runtime.default_mode_light: defaultModeId=434752734:2
+PASS runtime.collection_count: variableCount=104, otherCollections=[]
+PASS runtime.color_variables: colorVariables=104
+PASS runtime.missing_mode_values: missingModeValue=[]
+PASS runtime.sample_value_keys: values keys=['color/bg/page', 'color/brand/6', 'color/chart/categorical/1', 'color/text/1']
+PASS runtime.sample_values_match_descriptor: 4 variables x 2 modes; mismatches=none
+PASS runtime.frame_count: frameReports=2
+PASS runtime.frame_ids_match_top: ids=['434752734:109', '434752734:308']
+PASS runtime.frames_modes: modes=['dark', 'light']
+PASS runtime.frame.light.name: '06 图表与深色模式 · Light'
+PASS runtime.frame.light.geometry: 1280x1720
+PASS runtime.frame.light.explicit_mode: explicit=light/434752734:2, resolved=light/434752734:2
+PASS runtime.frame.light.resolved_mode: resolved=light/434752734:2
+PASS runtime.frame.light.node_count: nodes incl. frame=199
+PASS runtime.frame.light.element_counts: actual={'TEXT': 104, 'RECTANGLE': 62, 'ELLIPSE': 18, 'VECTOR': 14}
+PASS runtime.frame.light.bound_paints: boundPaints=258 expected=258
+PASS runtime.frame.light.unbound_solid: unboundSolidPaints=0
+PASS runtime.frame.light.distinct_bound: distinctBoundVariables=48 expected=48
+PASS runtime.frame.light.binding_histogram_exact: paints=258, variables=48, equals independent recomputation
+PASS runtime.frame.light.no_unknown_variable: all bound variable ids resolve inside Brand color
+PASS runtime.frame.dark.name: '06 图表与深色模式 · Dark'
+PASS runtime.frame.dark.geometry: 1280x1720
+PASS runtime.frame.dark.explicit_mode: explicit=dark/434752734:3, resolved=dark/434752734:3
+PASS runtime.frame.dark.resolved_mode: resolved=dark/434752734:3
+PASS runtime.frame.dark.node_count: nodes incl. frame=199
+PASS runtime.frame.dark.element_counts: actual={'TEXT': 104, 'RECTANGLE': 62, 'ELLIPSE': 18, 'VECTOR': 14}
+PASS runtime.frame.dark.bound_paints: boundPaints=258 expected=258
+PASS runtime.frame.dark.unbound_solid: unboundSolidPaints=0
+PASS runtime.frame.dark.distinct_bound: distinctBoundVariables=48 expected=48
+PASS runtime.frame.dark.binding_histogram_exact: paints=258, variables=48, equals independent recomputation
+PASS runtime.frame.dark.no_unknown_variable: all bound variable ids resolve inside Brand color
+PASS runtime.totals: 516 bound paints over 2 frames; 48 distinct variables per frame
+PASS probe.exists: design/figma/run/saved-fig-probe.json
+PASS probe.schema: clawforge-2713-openpencil-saved-probe/v1
+PASS probe.page_name: '06 图表与深色模式'
+PASS probe.only_page: pages=[('06 图表与深色模式', 2)]
+PASS probe.one_collection: collections=['Brand color']
+PASS probe.modes: modes=[('light', '434752734:2'), ('dark', '434752734:3')], default=434752734:2
+PASS probe.mode_ids_match_runtime: probe={'light': '434752734:2', 'dark': '434752734:3'} runtime={'light': '434752734:2', 'dark': '434752734:3'}
+PASS probe.variable_count: colorVariables=104, collection.variableCount=104
+PASS probe.variable_names_exact: missing=none, extra=none
+PASS probe.values_count: variables with persisted mode values=104
+PASS probe.values_rgba_persisted: 208 values compared to variables.figma.json; mismatches=none
+PASS probe.values_rgb255_persisted: 208 RGB triples checked; mismatches=none
+PASS probe.sample.color_bg_page.light: rgb=[246, 247, 249] a=1
+PASS probe.sample.color_bg_page.dark: rgb=[12, 15, 21] a=1
+PASS probe.sample.color_brand_6.light: rgb=[47, 91, 212] a=1
+PASS probe.sample.color_brand_6.dark: rgb=[109, 139, 240] a=1
+PASS probe.sample.color_text_1.light: rgb=[18, 22, 29] a=1
+PASS probe.sample.color_text_1.dark: rgb=[244, 246, 249] a=1
+PASS probe.sample.color_chart_categorical_1.light: rgb=[40, 94, 166] a=1
+PASS probe.sample.color_chart_categorical_1.dark: rgb=[97, 133, 211] a=1
+PASS probe.frame_count: frames=2
+PASS probe.frame_explicit_equals_resolved: 06 图表与深色模式 · Light: explicit=434752734:2, resolved=434752734:2
+PASS probe.frame_explicit_equals_resolved: 06 图表与深色模式 · Dark: explicit=434752734:3, resolved=434752734:3
+PASS probe.frames_modes: modes=['dark', 'light']
+PASS probe.frame.light.name: '06 图表与深色模式 · Light'
+PASS probe.frame.light.geometry: (0,0) 1280x1720
+PASS probe.frame.light.explicit_resolved_mode: expected modeId=434752734:2
+PASS probe.frame.light.node_count: nodeCount=199, types={'FRAME': 1, 'TEXT': 104, 'RECTANGLE': 62, 'VECTOR': 14, 'ELLIPSE': 18}
+PASS probe.frame.light.bound_paints: bound=258, unbound=0
+PASS probe.frame.light.distinct_bound: distinct=48
+PASS probe.frame.light.binding_histogram_exact: paints=258, variables=48, equals independent recomputation
+PASS probe.frame.light.text_layers_exact: texts=104, first='06 图表与深色模式'
+PASS probe.frame.light.matches_runtime: id=434752734:109 matches read-only Figma runtime report
+PASS probe.frame.dark.name: '06 图表与深色模式 · Dark'
+PASS probe.frame.dark.geometry: (1380,0) 1280x1720
+PASS probe.frame.dark.explicit_resolved_mode: expected modeId=434752734:3
+PASS probe.frame.dark.node_count: nodeCount=199, types={'FRAME': 1, 'TEXT': 104, 'RECTANGLE': 62, 'VECTOR': 14, 'ELLIPSE': 18}
+PASS probe.frame.dark.bound_paints: bound=258, unbound=0
+PASS probe.frame.dark.distinct_bound: distinct=48
+PASS probe.frame.dark.binding_histogram_exact: paints=258, variables=48, equals independent recomputation
+PASS probe.frame.dark.text_layers_exact: texts=104, first='06 图表与深色模式'
+PASS probe.frame.dark.matches_runtime: id=434752734:308 matches read-only Figma runtime report
+PASS probe.frames_have_ids: ids=['434752734:109', '434752734:308']
+PASS openpencil.cli_rerun_matches_snapshot: live OpenPencil 0.18.0 eval of saved .fig equals design/figma/run/saved-fig-probe.json
+PASS png.variable_panel_modes.exists: docs/screenshots/figma-variables-modes.png
+PASS png.variable_panel_modes.format: format=PNG, mode=RGB
+PASS png.variable_panel_modes.size_2560x1440: 2560x1440
+PASS png.variable_panel_modes.not_blank: distinct=10676, stddev=27.89, mean=248.0
+PASS png.page06_overview_both_modes.exists: docs/screenshots/figma-page06-overview-both-modes.png
+PASS png.page06_overview_both_modes.format: format=PNG, mode=RGB
+PASS png.page06_overview_both_modes.size_2560x1440: 2560x1440
+PASS png.page06_overview_both_modes.not_blank: distinct=15468, stddev=91.77, mean=195.8
+PASS png.variable_panel_modes.brand6_light_pixels: RGB(47, 91, 212) pixels=536
+PASS png.variable_panel_modes.brand6_dark_pixels: RGB(109, 139, 240) pixels=536
+PASS png.variable_panel_modes.two_mode_values_visible: distinct swatch colours (47, 91, 212) and (109, 139, 240) both present
+PASS png.page06_overview.light_bg_pixels: light bg RGB(246, 247, 249): total=216278, left=175783
+PASS png.page06_overview.dark_bg_pixels: dark bg RGB(12, 15, 21): total=216361, right=216361
+PASS png.page06_overview.brand6_both_modes_pixels: brand6 light RGB(47, 91, 212) px=2007, dark RGB(109, 139, 240) px=2095
+PASS png.page06_overview.left_brighter_than_right: left-half mean luma=239.8, right-half=151.8

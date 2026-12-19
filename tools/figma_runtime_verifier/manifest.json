@@ -1,0 +1,15 @@
+{
+  "name": "ClawForge 2713 ReadOnly Runtime Verifier",
+  "id": "clawforge-2713-readonly-verifier",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}

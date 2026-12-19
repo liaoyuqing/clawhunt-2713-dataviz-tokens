@@ -1,0 +1,4 @@
+# Keep hash-pinned evidence byte-identical on every platform.
+*.fig binary
+*.png binary
+design/figma/run/*.json -text
